@@ -101,6 +101,9 @@ entities:
         type: bitfield
         name: error
         hidden: true
+        mapping:
+          - dps_val: 2097152
+            value: 0
       - id: 34
         type: string
         optional: true
@@ -435,6 +438,8 @@ entities:
         name: sensor
         mapping:
           - dps_val: 0
+            value: false
+          - dps_val: 2097152
             value: false
           - value: true
       - id: 28
